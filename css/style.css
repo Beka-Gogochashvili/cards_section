@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: Poppins-regular;
+  src: url(/fonts/Poppins-Regular.ttf);
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #f2f2f2;
+}
+
+.main_container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 1440px;
+
+  height: 100vh;
+  background-color: white;
+}
+
+.title {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 7px;
+  max-width: 540px;
+}
+
+.title h1:nth-child(1) {
+  color: #4d4f62;
+  font-family: Poppins-regular;
+  font-weight: 275;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 0.25px;
+}
+
+.title h1:nth-child(2) {
+  font-family: Poppins-regular;
+  font-weight: 600;
+  font-size: 36px;
+  line-height: 100%;
+  letter-spacing: 1px;
+  text-align: center;
+  color: #4d4f62;
+}
+
+.title p:nth-child(3) {
+  font-family: Poppins-regular;
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 25px;
+  letter-spacing: 0.1px;
+  text-align: center;
+  color: #4d4f62;
+  opacity: 50%;
+}
+
+.cards_container {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  max-width: 1110px;
+  height: 530px;
+  margin-top: 50px;
+}
+
+.box_item {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 350px;
+  height: 250px;
+  padding: 20px;
+  border-radius: 4px 4px 10px 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.box_item:hover {
+  box-shadow: 5px 5px 12px rgb(160, 160, 160);
+}
+
+.text_content h1:nth-child(1) {
+  font-family: Poppins-regular;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  color: #4d4f62;
+}
+
+.text_content p:nth-child(2) {
+  font-family: Poppins-regular;
+  font-weight: 400;
+  font-size: 13px;
+  line-height: 23px;
+  letter-spacing: 0.09px;
+  color: #4d4f62;
+  opacity: 50%;
+  padding: 6px 6px 0px 0px;
+}
+
+.img_icon_container {
+  align-self: flex-end;
+}
+
+.team_builder_karma_box {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 350px;
+  height: 530px;
+}
+
+.supervisor,
+.builder,
+.karma,
+.calculator_box {
+  position: relative;
+  cursor: pointer;
+}
+
+.supervisor::before {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 4px;
+  border-radius: 10px 10px 0px 0px;
+  background-color: #44d3d2;
+}
+
+.builder::before {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 4px;
+  border-radius: 10px 10px 0px 0px;
+  background-color: #ea5454;
+}
+
+.karma::before {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 4px;
+  border-radius: 10px 10px 0px 0px;
+  background-color: #fcae4a;
+}
+
+.calculator_box::before {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 4px;
+  border-radius: 10px 10px 0px 0px;
+  background-color: #549ef2;
+}
